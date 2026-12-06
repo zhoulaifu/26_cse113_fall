@@ -132,11 +132,11 @@ Present clear, fully justified answers. Each question is worth 10 points.
 
 22. Prove by mathematical induction that for every integer $n \ge 1$,
 
-    $$\sum_{i=1}^{n}(2i-1)^2 = \frac{n(2n-1)(2n+1)}{3}.$$
+    $\sum_{i=1}^{n}(2i-1)^2 = \frac{n(2n-1)(2n+1)}{3}$.
 
 23. Let $A$ be a set of six integers chosen from $\lbrace 1,2,\ldots,10\rbrace$. Prove that $A$ contains two distinct elements whose sum is $11$.
 
-24. Let $A$ be the set of all bit strings of length $4$ (for example, $0110 \in A$). Let $R$ be the relation defined on $A$ as follows: for bit strings $s$ and $t$ in $A$, we have $s\mathrel R t$ if and only if $s$ and $t$ contain the same number of $1$s.
+24. Let $A$ be the set of all bit strings of length $4$ (for example, $0110 \in A$). Let $R$ be the relation defined on $A$ as follows: for bit strings $s$ and $t$ in $A$, we have $s\mathrel R t$ if and only if $s$ and $t$ contain the same number of 1s.
 
     1. **[4 points]** Is $R$ an equivalence relation? Prove your answer.
     2. **[3 points]** If $R$ is an equivalence relation, what are the distinct equivalence classes of $R$? List the elements of each class.
